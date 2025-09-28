@@ -1,0 +1,106 @@
+enclave {
+    include "OmniStatus.h"
+    from "sgx_tstdc.edl" import *;
+
+    trusted {
+        /* define ECALLs here. */
+        // metadata
+        public OmniStatus ecall_metadata_initialize();
+
+        // metadatamock
+
+        // fileStore
+        public OmniStatus ecall_fileStore_add_file([in, string] const char* cid);
+        public OmniStatus ecall_fileStore_delete_file([in, string] const char* cid);
+
+        // dataSeal
+        public OmniStatus ecall_dataSeal_deal_file([in, string] const char* cid);
+
+        // config
+        public void ecall_config_set_file_path([in, string] const char* path);
+        public void ecall_config_set_profit_address([in, string] const char* profit_address);
+
+        // log
+        public OmniStatus ecall_log_error([in, string] const char* format, [in, string] const char* param1, int param2, float param3);
+        public OmniStatus ecall_log_warn([in, string] const char* format, [in, string] const char* param1, int param2, float param3);
+        public OmniStatus ecall_log_info([in, string] const char* format, [in, string] const char* param1, int param2, float param3);
+        public OmniStatus ecall_log_debug([in, string] const char* format, [in, string] const char* param1, int param2, float param3);
+
+        // storedFile
+        public OmniStatus ecall_storedFile_create([in, string] const char* json_str, [out] void** p_stored_file);
+        public void ecall_storedFile_destroy([in] void** p_stored_file);
+        public void ecall_storedFile_get_cid([in] void** p_stored_file, [out, size=len] char* p_cid, size_t len);
+        public void ecall_storedFile_get_hash([in] void** p_stored_file, [out, size=len] char* p_hash, size_t len);
+        public void ecall_storedFile_get_origin_size([in] void** p_stored_file, [out] size_t* size);
+        public void ecall_storedFile_get_sealed_size([in] void** p_stored_file, [out] size_t* size);
+
+        // validator
+        public void ecall_validator_validation_task();
+
+        // fileRandomInspector
+        public OmniStatus ecall_fileRandomInspector_random_inspect();
+        public OmniStatus ecall_fileRandomInspector_validate_file([in, string] const char* cid);
+
+        // fileValidator
+        public OmniStatus ecall_fileValidator_validate_file([in, string] const char* cid);
+        public OmniStatus ecall_fileValidator_validate_chunk([in, string] const char* cid, [in, string] const char* chunk_hash);
+        public OmniStatus ecall_fileValidator_validate_block([in, size=block_size] uint8_t* block_data, uint32_t block_size);
+
+        // reporter
+        public OmniStatus ecall_reporter_send_storage_proof(uint64_t time_stamp);
+
+        // attester
+        public OmniStatus ecall_attester_enter_network();
+
+        // plotScheduler
+        public OmniStatus ecall_plotScheduler_plot_increase();
+        public void ecall_plotScheduler_set_remaining_plot_task(uint32_t remaining_task);
+        public void ecall_plotScheduler_change_plot_task(uint32_t change_size);
+    };
+
+    untrusted {
+        /* define OCALLs here. */
+        void say_hello();
+
+        OmniStatus ocall_free_buffer([in] uint8_t** buffer);
+        void ocall_sleep(uint32_t m_s);
+
+        // config
+        //public void ocall_config_get_plot_path([out] char** path, [out] size_t* path_size);
+        //public void ocall_config_get_file_path([out] char** path, [out] size_t* path_size);
+
+        // fileUtils
+        OmniStatus ocall_fileUtils_create_directory([in, string] const char* path);
+        OmniStatus ocall_fileUtils_write_file([in, string] const char* path, [in, size=data_size] uint8_t* data, size_t data_size);
+        OmniStatus ocall_fileUtils_get_file([in, string] const char* path, [out] uint8_t** data, [out] uint32_t* data_size);
+        OmniStatus ocall_fileUtils_remove_file([in, string] const char* path);
+        OmniStatus ocall_fileUtils_remove_directory([in, string] const char* path);
+        OmniStatus ocall_fileUtils_rename([in, string] const char* old_path, [in, string] const char* new_path);
+
+        // ipfs
+        OmniStatus ocall_ipfs_get_block([in, string] const char* cid, [out] uint8_t** data, [out] uint32_t* size);
+        OmniStatus ocall_ipfs_del([in, string] const char* cid);
+        int ocall_ipfs_is_online();
+
+        // database
+        OmniStatus ocall_database_put([in, string] const char* key, [in, size=value_size] uint8_t* value, size_t value_size);
+        OmniStatus ocall_database_get([in, string] const char* key, [out] uint8_t** data, [out] size_t* size);
+        OmniStatus ocall_database_del([in, string] const char* key);
+
+        // log
+        void ocall_log_error([in, string] const char* value);
+        void ocall_log_warn([in, string] const char* value);
+        void ocall_log_info([in, string] const char* value);
+        void ocall_log_debug([in, string] const char* value);
+
+        // attester
+        OmniStatus ocall_attester_send_register_message([in, string] const char* register_info);
+
+        // reporter
+        OmniStatus ocall_reporter_send_storage_proof([in, string] const char* proof);
+
+        // plot
+        OmniStatus ocall_plot_do_plot(uint32_t plot_size)
+            allow(ecall_plotScheduler_plot_increase);
+    };
+};

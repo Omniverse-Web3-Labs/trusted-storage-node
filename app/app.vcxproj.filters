@@ -1,0 +1,245 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="源文件\log">
+      <UniqueIdentifier>{ac7dc8bc-a2af-47ec-8f0d-3f230490f118}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\config">
+      <UniqueIdentifier>{71b35ba6-416d-4934-9acc-2b1b885eea35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\fileStore">
+      <UniqueIdentifier>{c0c63032-b53d-4186-b743-4cf62bfd41bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\plot">
+      <UniqueIdentifier>{1447bc33-57bd-49fb-8389-5ddfcad95535}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\process">
+      <UniqueIdentifier>{b8fd2f20-34cf-40e0-a244-4855c37fd9b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\include">
+      <UniqueIdentifier>{2d6263df-3e47-48f2-9d99-271802c24c89}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{646fe242-7571-4c10-a0d5-38337a107b6e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\reporter">
+      <UniqueIdentifier>{9b57cb63-b425-4206-a30f-142c34944023}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Generated Files">
+      <UniqueIdentifier>{78eaccf1-b639-4af9-93b3-7492ff346a3d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\bridge">
+      <UniqueIdentifier>{3f679ed7-6274-4468-986d-5fb5d3d2f992}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\database">
+      <UniqueIdentifier>{008d6625-7f55-4424-b2e5-7201d66b2334}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\ipfs">
+      <UniqueIdentifier>{b2d5d91e-4c8a-4d57-a822-d9d7426ca42d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\utils">
+      <UniqueIdentifier>{d81875ef-0f7b-4fff-a1b1-9684fdf7fe7c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\third_part">
+      <UniqueIdentifier>{eba8213d-cbbb-4caf-add2-e176f871b3ee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\third_part\json">
+      <UniqueIdentifier>{3ece0398-3b4a-4c96-962a-88e303a087f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\attester">
+      <UniqueIdentifier>{0ac6f2c3-11d6-448e-bf1b-39204bf6955d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\validator">
+      <UniqueIdentifier>{00858ff0-23fa-446b-92da-baf5cf1fbd25}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\http">
+      <UniqueIdentifier>{2dbc76e3-933a-4283-bcf2-94632a9bb483}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\third_part\thread">
+      <UniqueIdentifier>{eb102085-e028-4245-9ecf-88b12b015d78}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\src\app\log\Log.cpp">
+      <Filter>源文件\log</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\config\Config.cpp">
+      <Filter>源文件\config</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\fileStore\FileStore.cpp">
+      <Filter>源文件\fileStore</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\plot\Plot.cpp">
+      <Filter>源文件\plot</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\process\Process.cpp">
+      <Filter>源文件\process</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\App.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\reporter\Reporter.cpp">
+      <Filter>源文件\reporter</Filter>
+    </ClCompile>
+    <ClCompile Include="enclave_u.c">
+      <Filter>Generated Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\bridge\OCalls.cpp">
+      <Filter>源文件\bridge</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\database\Database.cpp">
+      <Filter>源文件\database</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\ipfs\IPFS.cpp">
+      <Filter>源文件\ipfs</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\utils\FileUtils.cpp">
+      <Filter>源文件\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="..\third_part\json\CJsonObject.cpp">
+      <Filter>源文件\third_part\json</Filter>
+    </ClCompile>
+    <ClCompile Include="..\third_part\json\cJSON.c">
+      <Filter>源文件\third_part\json</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\attester\Attester.cpp">
+      <Filter>源文件\attester</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\validator\Validator.cpp">
+      <Filter>源文件\validator</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\utils\Utils.cpp">
+      <Filter>源文件\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="..\third_part\thread\YAsync.cpp">
+      <Filter>源文件\third_part\thread</Filter>
+    </ClCompile>
+    <ClCompile Include="..\third_part\thread\YThread_11.cpp">
+      <Filter>源文件\third_part\thread</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\http\ReplyProcess.cpp">
+      <Filter>源文件\http</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\http\RestServer.cpp">
+      <Filter>源文件\http</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\http\WebMessage.cpp">
+      <Filter>源文件\http</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\app\utils\DiskUtils.cpp">
+      <Filter>源文件\utils</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\src\app\log\Log.h">
+      <Filter>源文件\log</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\config\Config.h">
+      <Filter>源文件\config</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\fileStore\FileStore.h">
+      <Filter>源文件\fileStore</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\plot\Plot.h">
+      <Filter>源文件\plot</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\process\Process.h">
+      <Filter>源文件\process</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\include\global.h.in">
+      <Filter>源文件\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\include\global.h">
+      <Filter>源文件\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\reporter\Reporter.h">
+      <Filter>源文件\reporter</Filter>
+    </ClInclude>
+    <ClInclude Include="enclave_u.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\database\Database.h">
+      <Filter>源文件\database</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\ipfs\IPFS.h">
+      <Filter>源文件\ipfs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\utils\FileUtils.h">
+      <Filter>源文件\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="..\third_part\json\cJSON.h">
+      <Filter>源文件\third_part\json</Filter>
+    </ClInclude>
+    <ClInclude Include="..\third_part\json\CJsonObject.hpp">
+      <Filter>源文件\third_part\json</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\ipfs\IIPFS.h">
+      <Filter>源文件\ipfs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\include\Resource.h">
+      <Filter>源文件\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\attester\Attester.h">
+      <Filter>源文件\attester</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\validator\Validator.h">
+      <Filter>源文件\validator</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\utils\Utils.h">
+      <Filter>源文件\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="..\third_part\thread\__YAsync.hpp">
+      <Filter>源文件\third_part\thread</Filter>
+    </ClInclude>
+    <ClInclude Include="..\third_part\thread\m_eval_if_c.hpp">
+      <Filter>源文件\third_part\thread</Filter>
+    </ClInclude>
+    <ClInclude Include="..\third_part\thread\m_static_type.hpp">
+      <Filter>源文件\third_part\thread</Filter>
+    </ClInclude>
+    <ClInclude Include="..\third_part\thread\TSDataQueue.hpp">
+      <Filter>源文件\third_part\thread</Filter>
+    </ClInclude>
+    <ClInclude Include="..\third_part\thread\TypeJudge.hpp">
+      <Filter>源文件\third_part\thread</Filter>
+    </ClInclude>
+    <ClInclude Include="..\third_part\thread\YAsync.hpp">
+      <Filter>源文件\third_part\thread</Filter>
+    </ClInclude>
+    <ClInclude Include="..\third_part\thread\YThread_11.hpp">
+      <Filter>源文件\third_part\thread</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\http\ReplyProcess.h">
+      <Filter>源文件\http</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\http\RestServer.h">
+      <Filter>源文件\http</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\http\WebMessage.h">
+      <Filter>源文件\http</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\utils\DiskUtils.h">
+      <Filter>源文件\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\app\include\Parameter.h">
+      <Filter>源文件\include</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="..\enclave\enclave.edl">
+      <Filter>Source Files</Filter>
+    </CustomBuild>
+  </ItemGroup>
+</Project>

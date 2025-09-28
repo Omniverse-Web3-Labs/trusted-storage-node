@@ -1,0 +1,240 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Generated Files">
+      <UniqueIdentifier>{12cfbce8-8521-4114-b830-2b2260e464d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{c7f28dce-cbca-400b-9631-d6a73e126a00}</UniqueIdentifier>
+      <Extensions>cpp;c;edl;def;</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{9c899b85-ba20-46bc-98ba-88bf9bb8043b}</UniqueIdentifier>
+      <Extensions>h;hpp;</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{34dfbe7d-3c22-45cd-95ac-7f11b4d69449}</UniqueIdentifier>
+      <Extensions>rc;xml;pem;</Extensions>
+    </Filter>
+    <Filter Include="Source Files\metadata">
+      <UniqueIdentifier>{3395406d-81ca-4639-bb21-3b0931498209}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\include">
+      <UniqueIdentifier>{a694b5bc-2918-416a-8982-d26193bfcee1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\fileStore">
+      <UniqueIdentifier>{6a39631c-0f2f-42bd-ba59-10ce74b5d649}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ipfs">
+      <UniqueIdentifier>{79a3b3f9-5de2-4da1-a5ea-b8ebba319417}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\utils">
+      <UniqueIdentifier>{46a2cb4c-985a-4238-afb3-1063e4eaeab0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\third_part">
+      <UniqueIdentifier>{d2d9e7c3-0098-4e3e-b227-7d63f22a59c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\third_part\json">
+      <UniqueIdentifier>{cbdf2582-8885-44e9-a61a-6063b19fb6e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\config">
+      <UniqueIdentifier>{dd16edce-c289-452b-9cd5-2db5dd8af409}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\database">
+      <UniqueIdentifier>{14472b51-1c7c-4c38-aa29-4cf9f91eca69}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\log">
+      <UniqueIdentifier>{0e83ffd9-9f19-4af1-9f58-912d66bb98c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\attester">
+      <UniqueIdentifier>{d6733c3d-9069-4540-b5e2-e0a3066296e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\validator">
+      <UniqueIdentifier>{d67fc01f-4b2e-4cda-84fc-23c869a6c5a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\reporter">
+      <UniqueIdentifier>{2788576b-8da3-40d2-a146-50eba620e9b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\plot">
+      <UniqueIdentifier>{87631233-48ca-45c2-8f01-a4f91b7fe972}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\validator\file">
+      <UniqueIdentifier>{545480a7-9f37-45b2-98ef-36e55eed9a83}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\validator\plot">
+      <UniqueIdentifier>{8f971c33-b5bb-4c67-9675-1165629275dc}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="$(projectname)_t.c">
+      <Filter>Generated Files</Filter>
+    </ClCompile>
+    <ClCompile Include="$(projectname).cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\metadata\Metadata.cpp">
+      <Filter>Source Files\metadata</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\fileStore\FileStore.cpp">
+      <Filter>Source Files\fileStore</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\fileStore\DataSeal.cpp">
+      <Filter>Source Files\fileStore</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\utils\FileUtils.cpp">
+      <Filter>Source Files\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\ipfs\IPFS.cpp">
+      <Filter>Source Files\ipfs</Filter>
+    </ClCompile>
+    <ClCompile Include="..\third_part\json\cJSON.c">
+      <Filter>Source Files\third_part\json</Filter>
+    </ClCompile>
+    <ClCompile Include="..\third_part\json\CJsonObject.cpp">
+      <Filter>Source Files\third_part\json</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\utils\Utils.cpp">
+      <Filter>Source Files\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\utils\CryptoUtils.cpp">
+      <Filter>Source Files\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\config\Config.cpp">
+      <Filter>Source Files\config</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\database\Database.cpp">
+      <Filter>Source Files\database</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\log\Log.cpp">
+      <Filter>Source Files\log</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\metadata\StoredFile.cpp">
+      <Filter>Source Files\metadata</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\attester\Attester.cpp">
+      <Filter>Source Files\attester</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\validator\Validator.cpp">
+      <Filter>Source Files\validator</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\reporter\Reporter.cpp">
+      <Filter>Source Files\reporter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\plot\Ploter.cpp">
+      <Filter>Source Files\plot</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\plot\PlotScheduler.cpp">
+      <Filter>Source Files\plot</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\validator\file\FileRandomInspector.cpp">
+      <Filter>Source Files\validator\file</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\validator\file\FileValidator.cpp">
+      <Filter>Source Files\validator\file</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\validator\plot\PlotRandomInspector.cpp">
+      <Filter>Source Files\validator\plot</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\enclave\validator\plot\PlotValidator.cpp">
+      <Filter>Source Files\validator\plot</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="$(projectname)_t.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\metadata\Metadata.h">
+      <Filter>Source Files\metadata</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\fileStore\FileStore.h">
+      <Filter>Source Files\fileStore</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\fileStore\DataSeal.h">
+      <Filter>Source Files\fileStore</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\utils\FileUtils.h">
+      <Filter>Source Files\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\include\Parameter.h">
+      <Filter>Source Files\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\ipfs\IPFS.h">
+      <Filter>Source Files\ipfs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\third_part\json\cJSON.h">
+      <Filter>Source Files\third_part\json</Filter>
+    </ClInclude>
+    <ClInclude Include="..\third_part\json\CJsonObject.hpp">
+      <Filter>Source Files\third_part\json</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\utils\Utils.h">
+      <Filter>Source Files\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\utils\CryptoUtils.h">
+      <Filter>Source Files\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\config\Config.h">
+      <Filter>Source Files\config</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\include\global.h">
+      <Filter>Source Files\include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\database\Database.h">
+      <Filter>Source Files\database</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\log\Log.h">
+      <Filter>Source Files\log</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\metadata\IMetadata.h">
+      <Filter>Source Files\metadata</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\metadata\StoredFile.h">
+      <Filter>Source Files\metadata</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\attester\Attester.h">
+      <Filter>Source Files\attester</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\validator\Validator.h">
+      <Filter>Source Files\validator</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\reporter\Reporter.h">
+      <Filter>Source Files\reporter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\plot\Ploter.h">
+      <Filter>Source Files\plot</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\plot\PlotScheduler.h">
+      <Filter>Source Files\plot</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\validator\file\FileRandomInspector.h">
+      <Filter>Source Files\validator\file</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\validator\file\FileValidator.h">
+      <Filter>Source Files\validator\file</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\validator\plot\PlotRandomInspector.h">
+      <Filter>Source Files\validator\plot</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\validator\plot\PlotValidator.h">
+      <Filter>Source Files\validator\plot</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\enclave\include\Resource.h">
+      <Filter>Source Files\include</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Xml Include="$(projectname).config.xml">
+      <Filter>Resource Files</Filter>
+    </Xml>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="$(projectname).edl">
+      <Filter>Source Files</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="enclave_private.pem">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+</Project>
